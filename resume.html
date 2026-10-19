@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Deployed: 2026-08-13 20:20:00 UTC -->
+<!-- Deployed: 2026-10-19 18:19:53 UTC -->
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -100,7 +100,11 @@
       display:flex; flex-wrap:wrap; gap: 12px 16px;
       font-size: 0.96rem;
     }
-  </style>
+      .entry-date { color: var(--muted); font-size: 0.92rem; }
+    .skill-label { font-weight: 600; margin-bottom: 2px; }
+    header a { color: var(--accent); text-decoration: none; }
+    header a:hover { text-decoration: underline; }
+</style>
 </head>
 <body>
   <div class="container">
@@ -108,25 +112,24 @@
       <header>
         <div>
           <h1>Ruby Wu</h1>
-          <div class="muted">UX Designer · Interaction Design student</div>
+          <div class="muted">UX Designer &amp; Researcher · Seattle, WA</div>
         </div>
         <div class="muted" style="text-align:right; line-height:1.6;">
-          <div>rubywu.uxd@gmail.com</div>
-          <div><a href="https://github.com/rubywu-ux" target="_blank">GitHub</a></div>
+          <div><a href="mailto:rubywu.uxd@gmail.com">rubywu.uxd@gmail.com</a></div>
+          <div><a href="https://www.linkedin.com/in/ruby-wu02" target="_blank">LinkedIn</a> · <a href="https://github.com/rubywu-ux" target="_blank">GitHub</a></div>
         </div>
       </header>
 
       <div class="quick-links">
-        <a href="https://drive.google.com/file/d/1-PVSfKKsNwh2G6Yiadkg4iSIvUEvtJ_I/view?usp=share_link" target="_blank">Google Doc Resume</a>
         <a href="https://ruby-wu.framer.website" target="_blank">Portfolio</a>
-        <a href="resume.pdf" download>Download PDF</a>
+        <a href="resume.pdf?v=2026-10-19" download="RubyWu-Resume2026.pdf">Download PDF</a>
       </div>
 
       <section id="pdf-view">
         <h2>Printable PDF</h2>
         <div class="viewer">
-          <iframe src="resume.pdf" title="Resume PDF" width="100%" height="100%" style="border:0">
-            Your browser does not support PDFs. You can <a href="resume.pdf">download the PDF</a>.
+          <iframe src="resume.pdf?v=2026-10-19" title="Resume PDF" width="100%" height="100%" style="border:0">
+            Your browser does not support PDFs. You can <a href="resume.pdf?v=2026-10-19">download the PDF</a>.
           </iframe>
         </div>
       </section>
@@ -136,11 +139,11 @@
       <div class="grid">
         <div>
           <strong>University of Washington</strong>
-          <div class="muted">BDES: Interaction Design — September 2024 – May 2027<br>Seattle, WA</div>
+          <div class="muted">BDes, Interaction Design — Expected June 2027<br>Seattle, WA</div>
         </div>
         <div>
           <strong>Seattle Central College</strong>
-          <div class="muted">AA: Direct Transfer — September 2022 – June 2024<br>Seattle, WA</div>
+          <div class="muted">AA, Direct Transfer — September 2022 – June 2024<br>Seattle, WA</div>
         </div>
       </div>
     </section>
@@ -148,9 +151,10 @@
     <section>
       <h2>Skills</h2>
       <div class="grid">
-        <div>Figma<br>Prototyping<br>UX Research<br>Storyboarding</div>
-        <div>Python<br>Arduino IDE<br>Processing<br>VS Code / Copilot</div>
-        <div>Procreate<br>Adobe Creative Suite<br>A&amp;V Production<br>GitHub</div>
+        <div><div class="skill-label">Research</div>UX research<br>Personas<br>Synthesis<br>Field interviews<br>Storyboarding</div>
+        <div><div class="skill-label">Design</div>Figma<br>Miro<br>Prototyping<br>Project Management<br>Interaction design<br>Adobe Creative Suite</div>
+        <div><div class="skill-label">Code</div>Python<br>HTML/CSS/JavaScript<br>Arduino IDE</div>
+        <div><div class="skill-label">AI tools</div>Claude<br>GitHub Copilot<br>Figma Make</div>
       </div>
     </section>
 
@@ -158,26 +162,46 @@
       <h2>Projects</h2>
       <ul>
         <li>
-          <strong>Yubai — Smart IoT Home System</strong> · UX Design &amp; Research (May – July 2026)
-          <ul>
-            <li>Conducted UX research with older adults (60+) to design a culturally grounded smart home ecosystem.</li>
-            <li>Developed personas and multimodal interaction frameworks across displays, voice UI, and tangible controls.</li>
-            <li>Designed accessible interfaces and tangible workflows to balance ambient IoT with user agency.</li>
-          </ul>
+          <strong>Spotify Research Brief — User Agency &amp; Identity</strong> · Design Research<br>
+          <span class="entry-date">Oct 2026 – Present · Team project of 3</span>
+            <ul>
+              <li>Conducted the secondary research for a 6-week team study on what drives listeners to Spotify, focusing on FOMO, user identity, and social features.</li>
+              <li>Research methods include field interviews, secondary research, and walk-through.</li>
+            </ul>
         </li>
         <li>
-          <strong>UW Food Pantry — Winfo Hackathon</strong> · UX Design &amp; Prototyping (January 24, 2026)
-          <ul>
-            <li>Built a mobile app prototype in a 12-hour sprint to show live stock, filtering, and item hold workflows.</li>
-            <li>Added demand-responsive refill requests and restock notifications to reduce waste and improve supply data.</li>
-          </ul>
+          <strong>Yubai — Smart Home IoT System</strong> · UX Design, Research &amp; Development<br>
+          <span class="entry-date">May – Jul 2026 · Team project of 2</span>
+            <ul>
+              <li>Conducted 4 field interviews with older Chinese adults (60+); findings overturned the initial preventative design assumption and refocused the system on autonomy, self-cultivation, and family connection.</li>
+              <li>Designed a three-part ecosystem — voice assistant (Veo), tangible tea-tray ambiance controller (Pulse), and ambient wall display (Loom) — so users can share poetry and notes with family or signal “do not disturb” without a phone.</li>
+              <li>Defined a three-layer display model (Ambient → Glance → Inhabit) with voice-based user recognition, so private content only surfaces for the right person.</li>
+            </ul>
         </li>
         <li>
-          <strong>ARCA — Smart Sensing Camera</strong> · Directed Research (September – December 2025)
-          <ul>
-            <li>Explored tensions between security and privacy; proposed detection blurring and scheduled privacy states.</li>
-            <li>Designed UI components for identity recognition and area exclusion to increase transparency and control.</li>
-          </ul>
+          <strong>Whimsical Studio — Gesture-Controlled 3D Sculpting</strong> · Design &amp; Development<br>
+          <span class="entry-date">May 2026 (2 weeks)</span>
+            <ul>
+              <li>Designed and built a browser-based sculpting tool where webcam hand gestures rotate, move, scale, and split 3D models (Three.js, MediaPipe Hands).</li>
+              <li>Assigned coarse spatial moves to gestures and fine sculpting to the mouse, since hand tracking is too imprecise for detail work; added 8 brushes, undo, and STL export for 3D printing.</li>
+            </ul>
+        </li>
+        <li>
+          <strong>UW Food Pantry — WINFO Hackathon</strong> · Design Lead<br>
+          <span class="entry-date">Jan 2026 (1 day)</span>
+            <ul>
+              <li>Led a 4-person multidisciplinary team to design and prototype a mobile campus pantry app in a 12-hour sprint.</li>
+              <li>Prototyped live stock browsing, category filters, and item holds in Figma to cut wasted trips, plus restock requests that give suppliers real demand data.</li>
+            </ul>
+        </li>
+        <li>
+          <strong>ARCA — Smart Sensing Privacy System</strong> · Directed Research<br>
+          <span class="entry-date">Sep – Dec 2025</span>
+            <ul>
+              <li>Researched how hosts, guests, and family members experience in-home cameras and microphones, identifying the tension between security and bystander privacy.</li>
+              <li>Designed a four-state privacy system (True On, Medium, Strong, True Off) with hardware light indicators, so bystanders can verify what a device is sensing.</li>
+              <li>Mapped tiered sharing permissions (view status → live feed → limited controls → co-owner) for Airbnb-host and aging-parent scenarios.</li>
+            </ul>
         </li>
       </ul>
     </section>
@@ -186,16 +210,16 @@
       <h2>Experience</h2>
       <ul>
         <li>
-          <strong>Seattle Parks &amp; Recreation / Chinatown Community Center</strong> — Graphic Designer &amp; Organizer<br>
-          <span class="muted">February 2023 – December 2025 · Seattle, WA</span>
+          <strong>Seattle Parks &amp; Recreation, Chinatown Community Center</strong> · Graphic Designer &amp; Organizer<br>
+          <span class="entry-date">Feb 2023 – Dec 2025 · Seattle, WA</span>
+            <ul>
+              <li>Designed and produced 60 game shirts, 4 fliers, signage, and graphics for community events.</li>
+              <li>Organized 3 game tournaments serving the table tennis community.</li>
+            </ul>
         </li>
         <li>
-          <strong>FUTURE IELTS</strong> — English Teacher<br>
-          <span class="muted">October 2021 – June 2023 · Zhengzhou, China (Remote)</span>
-        </li>
-        <li>
-          <strong>Sweet Dental</strong> — Dental Assistant<br>
-          <span class="muted">December 2021 – March 2022 · San Juan, TX</span>
+          <strong>FUTURE IELTS</strong> · English Teacher (Remote)<br>
+          <span class="entry-date">Oct 2021 – Jun 2023 · Zhengzhou, China</span>
         </li>
       </ul>
     </section>
@@ -203,16 +227,16 @@
     <section>
       <h2>Languages</h2>
       <div class="grid">
-        <div>English (Native)</div>
-        <div>Spanish (Advanced)</div>
-        <div>Chinese (Limited)</div>
+        <div>English (native)</div>
+        <div>Spanish (advanced)</div>
+        <div>Chinese (limited)</div>
       </div>
     </section>
 
     <div class="footer-links">
       <a href="index.html">Back to index</a>
-      <a href="https://drive.google.com/file/d/1-PVSfKKsNwh2G6Yiadkg4iSIvUEvtJ_I/view?usp=share_link" target="_blank">Google Doc</a>
       <a href="https://ruby-wu.framer.website" target="_blank">Portfolio</a>
+      <a href="https://www.linkedin.com/in/ruby-wu02" target="_blank">LinkedIn</a>
     </div>
     </div>
   </div>
