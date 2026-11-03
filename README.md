@@ -6,7 +6,7 @@ Based in Seattle, WA — UX Designer & Researcher and Interaction Design student
 This repository hosts Ruby Wu's resume site, downloadable PDF, and public portfolio links.
 
 - Resume page: [Resume page](https://rubywu-ux.github.io/rubywu-resume/resume.html)
-- Portfolio: [ruby-wu.framer.website](https://ruby-wu.framer.website)
+- Portfolio: [rubyw.de](https://rubyw.de)
 - Download PDF: [resume.pdf](resume.pdf)
 
 View locally:
